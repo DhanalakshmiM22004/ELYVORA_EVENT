@@ -1,0 +1,35 @@
+/* Dark-mode polish for native controls (date pickers, scrollbars) and browser autofill */
+.dark input, .dark select, .dark textarea { color-scheme: dark; }
+.inp:-webkit-autofill, .auth-inp:-webkit-autofill { -webkit-text-fill-color: #0B1220; caret-color: #0B1220; box-shadow: 0 0 0 1000px #fff inset; transition: background-color 9999s; }
+.dark .inp:-webkit-autofill, .dark .auth-inp:-webkit-autofill { -webkit-text-fill-color: #fff; caret-color: #fff; box-shadow: 0 0 0 1000px #111a2c inset; }
+/* two-handle price slider */
+.dual-range input[type=range] { position: absolute; left: 0; top: 0; width: 100%; height: 20px; margin: 0; background: none; pointer-events: none; -webkit-appearance: none; appearance: none; }
+.dual-range input[type=range]::-webkit-slider-runnable-track { background: transparent; height: 20px; }
+.dual-range input[type=range]::-moz-range-track { background: transparent; }
+.dual-range input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; pointer-events: auto; width: 20px; height: 20px; margin-top: 0; border-radius: 50%; background: #D4A373; border: 3px solid #fff; box-shadow: 0 1px 6px rgba(0,0,0,.4); cursor: pointer; }
+.dual-range input[type=range]::-moz-range-thumb { pointer-events: auto; width: 14px; height: 14px; border-radius: 50%; background: #D4A373; border: 3px solid #fff; box-shadow: 0 1px 6px rgba(0,0,0,.4); cursor: pointer; }
+/* 404 page motion */
+@keyframes float { 0%, 100% { transform: translateY(0) rotate(-1deg); } 50% { transform: translateY(-10px) rotate(1deg); } }
+@keyframes twinkle { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.float { animation: float 6s ease-in-out infinite; }
+.twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .float, .twinkle { animation: none; } }
+
+/* cream checkout cards stay light even when the site is in dark mode */
+.dark .lux-light .inp { background: #fff; color: #0B1220; border-color: rgba(0,0,0,.15); color-scheme: light; }
+.dark .lux-light .dark\:text-mute { color: #475569; }
+.dark .lux-light .dark\:bg-white\/5 { background-color: rgba(0,0,0,.05); }
+.dark .lux-light .dark\:border-white\/15 { border-color: rgba(0,0,0,.15); }
+
+/* slim gold scrollbar for the notification list */
+.thin-scroll { scrollbar-width: thin; scrollbar-color: rgba(212,163,115,.55) transparent; overscroll-behavior: contain; }
+@supports not (scrollbar-color: auto) {
+  .thin-scroll::-webkit-scrollbar { width: 5px; }
+  .thin-scroll::-webkit-scrollbar-thumb { background: rgba(212,163,115,.55); border-radius: 9px; }
+}
+
+/* an open dropdown lifts its field (and card) above the ones that follow */
+main :is(.grid > *, .space-y-3 > *, .space-y-4 > *, form, .reveal):has([role="listbox"]) { position: relative; z-index: 80; }
+
+/* while the screen width is changing, lay out instantly */
+.resizing *, .resizing *::before, .resizing *::after { transition: none !important; }

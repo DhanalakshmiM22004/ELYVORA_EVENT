@@ -1,0 +1,8 @@
+/* On-scroll fade animations: every element tagged by ScrollEffects fades in and settles into place */
+.reveal { opacity: 0; translate: 0 30px; scale: 1; transition: opacity 1s ease var(--d, 0ms), translate 1s cubic-bezier(.22, 1, .36, 1) var(--d, 0ms), scale 1s cubic-bezier(.22, 1, .36, 1) var(--d, 0ms), transform .3s ease, box-shadow .3s ease; will-change: opacity, translate; }
+.reveal[data-fx="left"] { translate: -46px 0; }
+.reveal[data-fx="right"] { translate: 46px 0; }
+.reveal[data-fx="zoom"] { translate: 0 0; scale: .94; }
+.reveal[data-fx="fade"] { translate: 0 0; }
+.reveal.in { opacity: 1; translate: 0 0; scale: 1; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; translate: none; scale: 1; transition: none; } }

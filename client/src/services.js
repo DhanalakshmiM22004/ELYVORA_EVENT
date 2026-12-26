@@ -1,0 +1,8 @@
+// Shared service list (navbar menu, footer column and Services page)
+export const SERVICES = [
+  { id: 'event-discovery', name: 'Event Discovery', to: '/events', icon: 'M21 21l-4.3-4.3M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z', text: 'Search and filter concerts, workshops, sports and more by city, date and price.' },
+  { id: 'online-booking', name: 'Online Booking & QR Tickets', short: 'Online Booking', to: '/events', icon: 'M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2zM13 5v2M13 11v2M13 17v2', text: 'Pick a ticket type, pay securely and get an instant QR e-ticket.' },
+  { id: 'ai-planner', name: 'AI Event Planner', to: '/planner', icon: 'M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z', text: 'Share your budget and interests and get a ready-made event lineup.' },
+  { id: 'corporate-private', name: 'Corporate & Private Events', short: 'Corporate Events', to: '/contact', icon: 'M4 7h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zM9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 13h18', text: 'Conferences, weddings and launches planned and managed end to end.' },
+  { id: 'organizer-tools', name: 'Organizer Tools', to: '/dashboard', icon: 'M18 20V10M12 20V4M6 20v-6', text: 'Create events, scan QR check-ins, send updates and track revenue.' },
+  { id: 'photo-memories', name: 'Photo Memories', to: '/contact', icon: 'M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z', text: 'Relive every event with shared galleries and highlights (coming soon).' }];
